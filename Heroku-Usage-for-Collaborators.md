@@ -1,4 +1,4 @@
-If you have access to the real Calories server, then follow these steps:
+**If you have access to the real Calories server**, then follow these steps:
 1. Push your branch to `origin` and log in to [Heroku](https://www.heroku.com)
 2. Go to the [deployment page](https://dashboard.heroku.com/apps/calories-staging/deploy/github) of the `calories-staging` app
 4. Scroll down to "Deploy a GitHub branch" and select your branch
