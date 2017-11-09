@@ -7,7 +7,7 @@ Using relational database
 - max_cal: bigint
 
 **ENTRIES:**
-- f_user_id: bigserial
+- fuser_id: bigserial
 - item: string(char[256])
 - time: bigint
 - calories: bigint
