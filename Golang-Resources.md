@@ -10,6 +10,9 @@ Examples:
 - :fire: [Facebook Messenger interactions in Go](https://github.com/abhinavdahiya/go-messenger-bot/blob/master/messenger.go) - we won't use this wrapper, but use it to guide building our own stuff (another one [here](https://github.com/kkdai/FBBotTemplate))
 - [Go Slack Bot](https://github.com/ubclaunchpad/rocket)
 
+Other stuff:
+- [Manually setting up Heroku tables](https://stackoverflow.com/questions/20775490/how-to-create-or-manage-heroku-postgres-database-instance)
+
 ## Rob's Go Notes
 ### Features
 
