@@ -6,8 +6,8 @@ Use relational database: Table1 for ID, Table2 for food entry, Table3 for exerci
 
 **USER:**
 user_id: long
-cal_in: int
-cal_out: int
+cal_in: int    //summation of calories for the same userID in food entries 
+cal_out: int   //summation of calories for the same userID in exercise entries 
 
 **FOOD:**
 f_user_id: long
@@ -17,7 +17,7 @@ time: long
 comcalories:int
 ....carbs, protein, etc.
 
-**EXERCISE **
+**EXERCISE:**
 f_user_id: long
 entry_id: long 
 exercise_item: string(char[256])
