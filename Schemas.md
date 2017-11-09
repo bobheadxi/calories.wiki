@@ -8,8 +8,7 @@ Using relational database
 
 **ENTRIES:**
 - fuser_id: bigserial
-- item: string(char[256])
 - time: bigint
+- item: string(char[256])
 - calories: bigint
 ....carbs, protein, etc.
-
