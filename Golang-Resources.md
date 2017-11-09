@@ -11,7 +11,7 @@ Examples:
 - [Go Slack Bot](https://github.com/ubclaunchpad/rocket)
 
 Other stuff:
-- [Manually setting up Heroku tables](https://stackoverflow.com/questions/20775490/how-to-create-or-manage-heroku-postgres-database-instance)
+- :fire: [Manually setting up Heroku tables](https://stackoverflow.com/questions/20775490/how-to-create-or-manage-heroku-postgres-database-instance)
 
 ## Rob's Go Notes
 ### Features
