@@ -17,4 +17,9 @@ time: long
 comcalories:int
 ....carbs, protein, etc.
 
-**EXCERCISE **
+**EXERCISE **
+f_user_id: long
+entry_id: long 
+exercise_item: string(char[256])
+calories: int
+time: long
