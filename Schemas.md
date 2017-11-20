@@ -1,6 +1,7 @@
 These are our database schemas:
 
 **`USERS`:**
+
 | Name  | Column | Description |
 | ------------- | ------------- | ------------- |
 | user_id  | text  | Facebook ID of this user. Use for sending messages. |
@@ -9,6 +10,7 @@ These are our database schemas:
 | name | text | The first name of this user. |
 
 **`ENTRIES`:**
+
 | Name  | Column | Description |
 | ------------- | ------------- | ------------- |
 | fuser_id  | text  | Facebook ID associated with this entry, linked to `USERS`. |
