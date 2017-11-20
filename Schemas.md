@@ -2,7 +2,7 @@ These are our database schemas:
 
 **`USERS`:**
 
-| Name  | Column | Description |
+| Column  | Type | Description |
 | ------------- | ------------- | ------------- |
 | user_id  | text  | Facebook ID of this user. Use for sending messages. |
 | max_cal  | integer  | The desired daily calorie limit for this user. |
@@ -11,7 +11,7 @@ These are our database schemas:
 
 **`ENTRIES`:**
 
-| Name  | Column | Description |
+| Column  | Type | Description |
 | ------------- | ------------- | ------------- |
 | fuser_id  | text  | Facebook ID associated with this entry, linked to `USERS`. |
 | time  | bigint  | The time this entry was added (epoch time in milliseconds). |
