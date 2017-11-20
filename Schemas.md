@@ -6,7 +6,7 @@ These are our database schemas:
 | ------------- | ------------- | ------------- |
 | user_id  | text  | Facebook ID of this user. Use for sending messages. |
 | max_cal  | integer  | The desired daily calorie limit for this user. |
-| timezone  | timezone  | Timezone of user (e.g. -8 for Vancouver). |
+| timezone  | integer  | Timezone of user (e.g. -8 for Vancouver). |
 | name | text | The first name of this user. |
 
 **`ENTRIES`:**
