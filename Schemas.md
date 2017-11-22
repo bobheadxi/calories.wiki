@@ -1,6 +1,6 @@
 These are our database schemas:
 
-**`USERS`:**
+**`USERS`**
 
 | Column  | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -9,7 +9,7 @@ These are our database schemas:
 | timezone  | integer  | Timezone of user (e.g. -8 for Vancouver). |
 | name | text | The first name of this user. |
 
-**`ENTRIES`:**
+**`ENTRIES`**
 
 | Column  | Type | Description |
 | ------------- | ------------- | ------------- |
