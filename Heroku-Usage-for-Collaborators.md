@@ -25,10 +25,10 @@ You can access the database via:
 heroku pg:psql
 ```
 This will allow you to perform SQL statements directly on the database. To view the `users` table, for example:
-```bash
+```sql
 calories-staging::DATABASE=> table users;
 ```
 Or to update the timezone of a user:
-```bash
+```sql
 calories-staging::DATABASE=> update users set timezone=2 where name='Robert';
 ```
