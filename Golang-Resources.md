@@ -120,8 +120,8 @@ type MyInt struct {
 func (myInt MyInt) Add(i int) { ... } // implement Add
 ```
 
-### Goroutines
-
+### Concurrency
+**Goroutines**
 ```go
 func asyncTask() { ... }
 func main() {
@@ -135,12 +135,33 @@ Use when you have a task (eg `asyncTask` ) where you don't care how long it take
 
 If the caller exits before your goroutine finishes, however, the goroutine will be killed. RIP.
 
-### Channels
-
-Allow goroutines to interact with each other
+**Channels**
+Channels allow goroutines to interact with each other. Useful for keeping things in sync (?)
 
 ```go
 myChannel := make(chan int) // channel for transferring int
 myChannel <- 1 // send data to channel
 i = <-myChannel // receive data from channel
+```
+
+### Reflection
+See [Wikipedia article on reflection](https://en.wikipedia.org/wiki/Reflection_(computer_programming)#Uses):
+> Reflection can be used for observing and modifying program execution at runtime (...) Reflection is often used as part of software testing, such as for the runtime creation/instantiation of mock objects.
+
+Example:
+```go
+import "reflect"
+
+// Without reflection
+f := Foo{}
+f.Hello()
+
+// With reflection
+fT := reflect.TypeOf(Foo{})
+fV := reflect.New(fT)
+
+m := fV.MethodByName("Hello")
+if m.IsValid() {
+    m.Call(nil)
+}
 ```
