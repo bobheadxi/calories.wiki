@@ -1,5 +1,12 @@
-## Deployment
-**If you have access to the real Calories server**, this is the easiest way to deploy to Heroku:
+# Deployment
+If you have access to the real Calories server, this is the easiest way to deploy to Heroku:
+
+**UPDATE** - as of [#38](https://github.com/bobheadxi/calories/pull/38), the easiest way to deploy to Heroku is to simply run:
+```
+make deploy
+```
+
+Alternatively, the old-fashioned way:
 1. Push your branch to `origin` (GitHub) and log in to [Heroku](https://www.heroku.com)
 2. Go to the [deployment page](https://dashboard.heroku.com/apps/calories-staging/deploy/github) of the `calories-staging` app
 4. Scroll down to "Deploy a GitHub branch" and select your branch
@@ -12,14 +19,22 @@ git push heroku your-branch-name:master
 
 If you are doing trial-and-error deployments to make sure something work, make sure you use `git amend` to avoid unnecessary commits.
 
-## Logs
+# Logs
 You can access the server logs via:
 ```
 heroku logs --tail
 ```
 This will give you a live feed of a number of events that Heroku logs (HTTP requests, etc) as well as statements printed from `log.Print()`
 
-## Database
+# Database
+### Local Testing Database
+You can set up a local database by running:
+```
+make db
+```
+Unit tests for the `server` package will automatically point to this local database.
+
+### Heroku Database
 You can access the database via:
 ```
 heroku pg:psql
